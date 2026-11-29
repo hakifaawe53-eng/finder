@@ -1063,3 +1063,4 @@ if(user&&me)maybeAskLongTerm();
 (function(){var s=document.createElement("script");s.src="funnel.js?v=1";document.body.appendChild(s)})();
 (function(){var s=document.createElement("script");s.src="parrain.js?v=1";document.body.appendChild(s)})();
 (function(){var s=document.createElement("script");s.src="menu.js?v=1";document.body.appendChild(s)})();
+(function(){var s=document.createElement("script");s.src="wa.js?v=1";document.body.appendChild(s)})();
