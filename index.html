@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Finder – Achetez et vendez d’occasion en Côte d’Ivoire</title>
+<meta name="description" content="Finder : la plateforme de vente d’articles d’occasion en Côte d’Ivoire. Téléphones, vêtements, électroménager et plus encore, à Abidjan, Yamoussoukro, Bouaké et partout dans le pays.">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#007782">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Finder">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Finder – Achetez et vendez d’occasion en toute confiance">
+<meta property="og:description" content="Argent protégé, vendeurs vérifiés, zéro commission pour les vendeurs. La plateforme d’occasion de Côte d’Ivoire.">
+<meta property="og:url" content="https://finder.hakifaawe53.workers.dev/">
+<meta property="og:image" content="https://finder.hakifaawe53.workers.dev/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Finder : un sac de courses avec une loupe">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Finder – Achetez et vendez d’occasion en toute confiance">
+<meta name="twitter:description" content="Argent protégé, vendeurs vérifiés, zéro commission pour les vendeurs.">
+<meta name="twitter:image" content="https://finder.hakifaawe53.workers.dev/og-image.jpg">
+<style>
+:root{--ink:#171717;--mut:#757575;--t:#007782;--line:#e6e6e6;--f:#f5f5f5}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#fff;color:var(--ink);line-height:1.5}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:5}
+.logo{font-weight:700;font-size:1.6rem;color:var(--t);text-decoration:none}
+#burger{font-size:1.2rem;padding:6px 12px}
+#banner{order:5;flex-basis:100%;text-align:center;font-weight:600;color:var(--t);background:#E6F2F3;border-radius:4px;padding:8px 12px}
+.right{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+button,select,input,textarea{font:inherit}
+button{cursor:pointer;border-radius:4px;border:1px solid var(--t);padding:9px 14px;background:#fff;color:var(--t)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.pri{background:var(--t);color:#fff;font-weight:500}
+.pri:hover{background:#006069}
+a{color:var(--t)}
+:focus-visible{outline:3px solid #7FC4CB;outline-offset:2px}
+#bn{margin-left:4px}
+#side{position:fixed;top:0;left:0;bottom:0;width:260px;background:#fff;border-right:1px solid var(--line);padding:16px 8px;overflow:auto;transform:translateX(-100%);transition:transform .2s;z-index:30}
+body.menu #side{transform:none}
+#ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:25}
+body.menu #ov{display:block}
+#side h4{margin:16px 12px 4px;font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+#side button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--ink);padding:10px 12px;border-radius:4px}
+#side button:hover{background:var(--f)}
+#side button.on{background:#E6F2F3;color:var(--t);font-weight:600}
+main{min-width:0;max-width:1100px;margin:0 auto;padding:0 16px 48px}
+@media(min-width:900px){
+.shell{display:flex;align-items:flex-start}
+#side{position:sticky;top:64px;height:calc(100vh - 64px);flex:0 0 240px;transform:none;z-index:1}
+#burger,#ov{display:none!important}
+#banner{order:0;flex:1;flex-basis:auto}
+main{flex:1}
+}
+#f{display:grid;gap:8px;grid-template-columns:1fr 1fr;padding-top:16px}
+#f input,#f button{grid-column:1/-1}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--f);border-radius:4px;background:var(--f);color:var(--ink)}
+@media(min-width:760px){#f{grid-template-columns:2fr 1fr 1fr auto}#f input,#f button{grid-column:auto}}
+#sect{font-size:1.2rem;margin:16px 0 4px}
+.msg{color:var(--mut);min-height:1.5em;margin:4px 0 8px}
+#back{margin-bottom:12px}
+#shophd{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-top:16px}
+.shp{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.shp h2{margin:0;font-size:1.3rem}
+.logo2{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--f);flex:0 0 64px}
+.ph2{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--t);font-size:1.5rem;background:#E6F2F3}
+.vb{display:inline-block;background:#1D9BF0;color:#fff;border-radius:50%;width:16px;height:16px;line-height:16px;text-align:center;font-size:.7rem;margin-left:4px;vertical-align:middle}
+.idv{font-size:.8rem;color:#1D9BF0;margin-left:6px}
+.crit{margin:4px 0}
+#grid{display:grid;gap:16px 12px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.card{background:#fff;cursor:pointer;position:relative}
+.card img,.ph{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--f);display:block;border-radius:4px}
+.card.sold img,.card.sold .ph{opacity:.45}
+.tag{position:absolute;top:8px;left:8px;background:var(--ink);color:#fff;padding:2px 8px;border-radius:4px;font-size:.8rem}
+.card div{padding:8px 0}
+.card b{color:var(--ink)}
+.card h3{font-size:.95rem;margin:2px 0;font-weight:400;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.card small,.meta{color:var(--mut)}
+.card small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pt{color:var(--t);font-size:.85rem;margin:0}
+.card .pt{display:block}
+.shield{vertical-align:-2px;margin:0 2px}
+.ibtn{border:0;background:none;padding:0 4px;font-size:1rem;color:var(--t)}
+.ihead{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.ithumb{width:56px;height:56px;border-radius:4px;object-fit:cover;background:var(--f);flex:0 0 56px}
+.idimg{width:100%;border-radius:4px;margin-top:8px}
+.ordmsg{margin:6px 0}
+.heart{position:absolute;top:8px;right:8px;width:36px;height:36px;padding:0;border-radius:50%;border:0;background:#fff;color:#bbb;font-size:1.2rem;line-height:36px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.heart.on{color:var(--t)}
+body[data-acct="vendeur"] .heart{display:none}
+dialog{border:0;border-radius:8px;padding:20px;width:min(94vw,480px);max-height:90vh;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h2{margin:0 0 12px}
+label{display:block;margin:10px 0 4px;font-weight:600}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:8px 0}
+.chk input{width:auto;margin-top:4px}
+.lnk{display:inline-block;margin:6px 0}
+.row{display:flex;gap:8px;margin-top:14px}
+.row button{flex:1}
+#dc img{width:100%;border-radius:4px;margin-bottom:8px}
+.pr{font-size:1.4rem;font-weight:700;margin:4px 0 0}
+.seller{margin:10px 0 0}
+.seebtn,.revbtn,.sbtn{width:100%;margin-top:8px}
+.repbtn{width:100%;margin-top:8px;color:#B3261E;border-color:#B3261E}
+.soldnote{background:var(--f);padding:10px;border-radius:4px;text-align:center;margin-top:8px;font-weight:600}
+.testnote{background:#FFF4E5;border:1px solid #F0D4A8;padding:10px;border-radius:4px;font-size:.9rem}
+.tx,.ord{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.nt{padding:10px 0;border-bottom:1px solid var(--line)}
+.nt b{display:block}
+.nt.new{background:#E6F2F3;margin:0 -8px;padding:10px 8px;border-radius:4px}
+.ost{background:var(--f);border-radius:4px;padding:10px;margin-bottom:8px}
+#dmod ul{margin:4px 0;padding-left:20px}
+details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 4px}
+.whd{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.whd h2{margin:0}
+.bk{padding:4px 10px;font-size:1.3rem;border:0;background:none}
+.wrow{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.wlink{width:100%;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);text-align:left;border-radius:0}
+.wmid{text-align:center;padding:18px 0 8px}
+.wbig{font-size:2rem;font-weight:700;margin:0}
+.wcap{margin:0 0 12px}
+#wf input{margin-bottom:8px}
+.rev{margin:6px 0}
+.stars{color:#E8A317}
+.del{width:100%;margin-top:8px;color:#B3261E;border-color:#B3261E}
+.safe{font-size:.9rem;color:var(--mut);margin-top:10px}
+.err{color:#B3261E;min-height:1.4em}
+#dt h3,#dbq h3,#dmod h3,#dhelp h3,#dabout h3,#dpriv h3,#dsup h3{margin:16px 0 4px;font-size:1rem}
+#dt ul,#dabout ul,#dpriv ul{margin:4px 0;padding-left:20px}
+#mb{display:flex;flex-direction:column;gap:6px;max-height:50vh;overflow:auto;margin:8px 0}
+.b{max-width:80%;padding:8px 12px;border-radius:12px;background:var(--f);align-self:flex-start;white-space:pre-wrap;word-break:break-word}
+.b.me{background:var(--t);color:#fff;align-self:flex-end}
+.st{display:block;text-align:right;font-size:.7rem;opacity:.85;margin-top:2px}
+#mf input{flex:3}
+.conv{display:block;width:100%;text-align:left;margin-bottom:8px;color:var(--ink);border-color:var(--line)}
+.dot{background:var(--t);color:#fff;border-radius:10px;padding:0 7px;font-size:.8rem}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--t);color:#fff;padding:12px 18px;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3);z-index:40;cursor:pointer;max-width:90vw;text-align:center}
+footer{text-align:center;color:var(--mut);padding:24px 16px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="top">
+<button id="burger" aria-label="Ouvrir le menu">☰</button>
+<a class="logo" href="./">Finder</a>
+<!-- Texte du bandeau : à définir plus tard -->
+<div id="banner">Vendez ce que vous n’utilisez plus. Trouvez ce qu’il vous faut.</div>
+<div class="right">
+<button id="bell" hidden aria-label="Notifications">🔔<span id="bn" class="dot" hidden></span></button>
+<button id="sw" hidden></button>
+<button id="sell" class="pri">Vendre</button>
+<button id="auth">Connexion</button>
+</div>
+</header>
+<div id="ov"></div>
+<div class="shell">
+<aside id="side">
+<div id="acc" hidden>
+<h4>Mon compte</h4>
+<button id="bnt">Notifications</button>
+<button id="ord"></button>
+<button id="bq"></button>
+<button id="bcar" hidden>Ma carrière</button>
+<button id="mine">Mes annonces</button>
+<button id="fav">Favoris</button>
+<button id="msgs">Messages</button>
+<button id="wal"></button>
+<button id="pro">Mon profil</button>
+<button id="bid"></button>
+<button id="bmod" hidden>Modération</button>
+</div>
+<h4>Catégories</h4>
+<div id="cats"></div>
+<h4>Aide</h4>
+<button id="bhelp">Centre d’aide</button>
+<button id="bsup">Contacter le support</button>
+<button id="bvol">Déclarer un objet volé</button>
+<button id="babt">À propos de nous</button>
+<button id="bprv">Politique de confidentialité</button>
+<button class="tosl">Conditions et sécurité</button>
+</aside>
+<main>
+<form id="f">
+<input id="q" type="search" placeholder="Que cherchez-vous ? iPhone, robe, Samsung…" aria-label="Rechercher">
+<select id="fv" aria-label="Ville"></select>
+<select id="fe" aria-label="État"></select>
+<button class="pri">Chercher</button>
+</form>
+<section id="shophd" hidden></section>
+<h2 id="sect">Toutes les annonces</h2>
+<button id="back" hidden>Voir toutes les annonces</button>
+<p id="msg" class="msg" role="status"></p>
+<div id="grid"></div>
+</main>
+</div>
+<footer>Finder, la plateforme de vente d’articles d’occasion en Côte d’Ivoire. Payez avec le porte-monnaie Finder et confirmez la réception seulement quand vous avez l’article en main.<br><a href="#" class="hlpl">Centre d’aide</a> · <a href="#" class="abtl">À propos</a> · <a href="#" class="prvl">Confidentialité</a> · <a href="#" class="tosl">Conditions</a></footer>
+<div id="toast" hidden role="status"></div>
+<dialog id="da">
+<h2>Connexion</h2>
+<form id="af">
+<label for="em">Email</label><input id="em" name="em" type="email" required autocomplete="email">
+<label for="pw">Mot de passe (6 caractères minimum)</label><input id="pw" name="pw" type="password" minlength="6" required autocomplete="current-password">
+<label class="chk"><input type="checkbox" id="spw"> Afficher le mot de passe</label>
+<a href="#" id="fg" class="lnk">Mot de passe oublié ?</a>
+<p id="am" class="err" role="alert"></p>
+<div class="row"><button class="pri">Se connecter</button><button type="button" id="su">Créer un compte</button></div>
+<p class="meta">En créant un compte, vous acceptez les <a href="#" class="tosl">conditions d’utilisation</a> et la <a href="#" class="prvl">politique de confidentialité</a>.</p>
+<div class="row"><button type="button" data-x>Fermer</button></div>
+</form>
+</dialog>
+<dialog id="dn">
+<h2>Nouveau mot de passe</h2>
+<form id="nf">
+<label for="np">Nouveau mot de passe (6 caractères minimum)</label><input id="np" name="np" type="password" minlength="6" required autocomplete="new-password">
+<label for="nc">Confirmer le mot de passe</label><input id="nc" name="nc" type="password" minlength="6" required autocomplete="new-password">
+<label class="chk"><input type="checkbox" id="snp"> Afficher les mots de passe</label>
+<p id="nm" class="err" role="alert"></p>
+<div class="row"><button class="pri">Enregistrer</button><button type="button" data-x>Fermer</button></div>
+</form>
+</dialog>
+<dialog id="dkyc">
+<h2>Vérification d’identité</h2>
+<div id="kinfo"></div>
+<form id="kf" hidden>
+<label for="kn">Nom (comme sur la pièce)</label><input id="kn" name="kn" required minlength="2" maxlength="60" autocomplete="family-name">
+<label for="kp">Prénoms</label><input id="kp" name="kp" required minlength="2" maxlength="80" autocomplete="given-name">
+<label for="kd">Date de naissance</label><input id="kd" name="kd" type="date" required>
+<label for="ka">Adresse (ville et quartier)</label><input id="ka" name="ka" required minlength="3" maxlength="150" autocomplete="street-address">
+<label for="kt">Numéro de téléphone</label><input id="kt" name="kt" type="tel" inputmode="tel" required placeholder="07 00 00 00 00" autocomplete="tel">
+<label for="kty">Type de pièce</label>
+<select id="kty" name="kty"><option value="CNI">Carte nationale d’identité</option><option value="Passeport">Passeport</option><option value="Permis">Permis de conduire</option><option value="Attestation">Attestation d’identité</option></select>
+<label for="kno">Numéro de la pièce</label><input id="kno" name="kno" required minlength="5" maxlength="30" autocomplete="off">
+<label for="kf1">Photo de la pièce (recto)</label><input id="kf1" name="kf1" type="file" accept="image/*" required>
+<p class="meta">Photo nette, sans reflet, avec les quatre coins visibles.</p>
+<label for="kf2">Selfie en tenant la pièce</label><input id="kf2" name="kf2" type="file" accept="image/*" required>
+<p class="meta">Votre visage et la pièce doivent être bien visibles.</p>
+<label class="chk"><input type="checkbox" name="kc" required> J’accepte que Finder traite ces informations pour vérifier mon identité et prévenir la fraude, comme expliqué dans la politique de confidentialité. Je certifie qu’elles sont exactes et que cette pièce est la mienne.</label>
+<p id="km" class="err" role="alert"></p>
+<div class="row"><button class="pri">Envoyer ma demande</button><button type="button" data-x>Plus tard</button></div>
+</form>
+<div class="row" id="kclose" hidden><button type="button" data-x>Fermer</button></div>
+</dialog>
+<dialog id="dcar"><h2>Ma carrière sur Finder</h2><div id="carc"></div><div class="row"><button type="button" data-x>Fermer</button></div></dialog>
+<dialog id="dnt">
+<div class="whd"><button type="button" class="bk" data-x aria-label="Retour">←</button><h2>Notifications</h2></div>
+<div id="ntl"></div>
+</dialog>
+<dialog id="dlt">
+<h2>Vendre à long terme ?</h2>
+<p>Vous êtes en compte vendeur. Souhaitez-vous vendre sur Finder à long terme ?</p>
+<p class="meta">Avec une boutique Finder, vous avez le nom de votre boutique, votre photo, tous vos articles au même endroit, votre délai de livraison, votre ville, des avis visibles par tous, et la possibilité d’obtenir le badge bleu de certification. Le badge bleu et la limite la plus élevée pour votre porte-monnaie vendeur demandent une vérification d’identité.</p>
+<div class="row"><button class="pri" id="ltyes">Oui, créer ma boutique</button><button id="ltno">Non, pas pour l’instant</button></div>
+</dialog>
+<dialog id="dbq">
+<h2 id="bqt">Ma boutique Finder</h2>
+<form id="bqf">
+<img id="bqimg" class="logo2" alt="" hidden>
+<div id="bqph" class="logo2 ph2">?</div>
+<label for="bqn">Nom de la boutique</label><input id="bqn" name="bnom" required minlength="2" maxlength="40" placeholder="Ex : Awa Mode">
+<label for="bqp">Photo de profil de la boutique</label><input id="bqp" name="bphoto" type="file" accept="image/*">
+<label for="bqv">Ville</label><select id="bqv" name="bville"></select>
+<label for="bqd">Délai de livraison</label><select id="bqd" name="bdelai"></select>
+<p id="bqm" class="err" role="alert"></p>
+<div class="row"><button class="pri" id="bqs">Créer ma boutique</button><button type="button" data-x>Fermer</button></div>
+</form>
+<div id="bqx" hidden>
+<h3>Mes articles</h3>
+<div class="row"><button type="button" id="bqa">Ajouter un article</button><button type="button" id="bqo">Voir ma boutique</button></div>
+<h3>Certification (badge bleu)</h3>
+<div id="bqc"></div>
+</div>
+</dialog>
+<dialog id="dpi">
+<h2>Protection acheteur</h2>
+<div id="dpic"></div>
+<p class="meta">La protection acheteur garde votre argent jusqu’à la réception de l’article. Si l’article n’arrive pas ou n’est pas conforme, signalez-le avant de confirmer : Finder examine la situation et peut vous rembourser.</p>
+<div class="row"><button type="button" data-x>Fermer</button></div>
+</dialog>
+<dialog id="dvol">
+<h2>Déclarer un objet volé</h2>
+<p class="meta">Si on vous a volé un objet (téléphone, ordinateur, moto…), donnez son IMEI ou son numéro de série. Si quelqu’un essaie de le vendre sur Finder, l’annonce sera mise en vérification. Pensez aussi à porter plainte.</p>
+<form id="vf">
+<label for="vn">IMEI, numéro de série ou de châssis</label><input id="vn" name="vn" required maxlength="40" autocomplete="off">
+<label for="vd">Description (marque, modèle, date et lieu du vol)</label><textarea id="vd" name="vd" rows="3" maxlength="300"></textarea>
+<label class="chk"><input type="checkbox" name="va" required> Je certifie que cette déclaration est exacte. Une fausse déclaration peut entraîner la fermeture de mon compte.</label>
+<p id="vm" class="err" role="alert"></p>
+<div class="row"><button class="pri">Envoyer la déclaration</button><button type="button" data-x>Fermer</button></div>
+</form>
+</dialog>
+<dialog id="dmod"><h2>Modération</h2><div id="dmc"></div><div class="row"><button type="button" data-x>Fermer</button></div></dialog>
+<dialog id="dhelp">
+<h2>Centre d’aide</h2>
+<p class="meta">Tout ce qu’il faut savoir pour utiliser Finder. Vous ne trouvez pas la réponse ? Contactez le support.</p>
+<h3>Pour commencer</h3>
+<details><summary>Comment créer un compte ?</summary><p>Appuyez sur « Connexion », puis sur « Créer un compte » avec votre email et un mot de passe de 6 caractères minimum. Choisissez ensuite votre nom affiché et si vous voulez d’abord acheter ou vendre.</p></details>
+<details><summary>Quelle différence entre compte client et compte vendeur ?</summary><p>Le compte client sert à acheter, le compte vendeur sert à vendre. Chacun a son propre porte-monnaie. Vous passez de l’un à l’autre avec le bouton « Compte client ⇄ Vendeur » en haut de l’écran. Un client ne peut pas vendre et un vendeur ne peut pas acheter.</p></details>
+<details><summary>J’ai oublié mon mot de passe</summary><p>Dans la fenêtre de connexion, entrez
